@@ -1,0 +1,149 @@
+{
+  "_comment": "Search-normaliser dictionary. Applied to BOTH the user query and every KB passage before TF-IDF, so spelling variants / Roman Urdu / Urdu script collapse to one canonical English token. These are search hints only - NO answer text lives here. Keys are matched as whole words/phrases (longest first).",
+
+  "synonyms": {
+    "lisens": "licence", "lisns": "licence", "lisence": "licence", "lisense": "licence", "licens": "licence",
+    "laisans": "licence", "laisens": "licence", "license": "licence", "licenses": "licence", "licences": "licence",
+    "licensing": "licence", "licencing": "licence", "lycense": "licence",
+    "لائسنس": "licence", "لائیسنس": "licence", "لائسینس": "licence", "لایسنس": "licence",
+
+    "fis": "fee", "fees": "fee", "fiss": "fee", "فیس": "fee", "فیسیں": "fee",
+    "cost": "fee", "costs": "fee", "price": "fee", "prices": "fee", "charges": "fee", "charge": "fee",
+    "qeemat": "fee", "keemat": "fee", "qimat": "fee", "kimat": "fee", "قیمت": "fee", "خرچہ": "fee", "kharcha": "fee",
+
+    "umar": "age", "umr": "age", "umer": "age", "عمر": "age",
+    "kam az kam": "minimum", "kam se kam": "minimum", "کم از کم": "minimum", "min": "minimum",
+
+    "motrsaikal": "motorcycle", "motorsaikal": "motorcycle", "motarsaikal": "motorcycle", "motr saikal": "motorcycle",
+    "motor saikal": "motorcycle", "motor cycle": "motorcycle", "motorcycles": "motorcycle", "motarcycle": "motorcycle",
+    "mottorcycle": "motorcycle", "motorbike": "motorcycle", "bike": "motorcycle", "bikes": "motorcycle",
+    "moter saikal": "motorcycle", "mtr saikal": "motorcycle",
+    "موٹر سائیکل": "motorcycle", "موٹرسائیکل": "motorcycle", "موٹر سائکل": "motorcycle",
+
+    "motor car": "car", "gari": "car", "gaari": "car", "gadi": "car", "gaadi": "car", "cars": "car",
+    "گاڑی": "car", "کار": "car",
+
+    "lerner": "learner", "learnr": "learner", "larnar": "learner", "learning": "learner",
+    "لرنر": "learner", "parmit": "permit", "permt": "permit", "پرمٹ": "permit", "permits": "permit",
+
+    "kitni": "how much", "kitna": "how much", "kitne": "how much", "kitnay": "how much", "kitney": "how much",
+    "kitnaa": "how much", "کتنی": "how much", "کتنا": "how much", "کتنے": "how much",
+    "kaise": "how", "kese": "how", "kaisay": "how", "kesay": "how", "کیسے": "how",
+    "kab": "when", "kabtak": "when", "کب": "when",
+    "kitni umar": "minimum age", "kitna umar": "minimum age", "umar kitni": "minimum age", "age limit": "minimum age",
+    "umar ki had": "minimum age", "عمر کتنی": "minimum age", "کتنی عمر": "minimum age", "عمر کی حد": "minimum age",
+    "website": "website online", "site": "website online", "portal": "website online", "weblink": "website online",
+    "web site": "website online", "ویب سائٹ": "website online",
+
+    "tajdeed": "renew", "tajdid": "renew", "تجدید": "renew", "renewal": "renew", "renewed": "renew",
+    "renewing": "renew", "renews": "renew",
+    "expired": "expire", "expires": "expire", "expiry": "expire", "expiring": "expire",
+    "late": "late", "taakheer": "late", "تاخیر": "late",
+
+    "jurmana": "fine", "jarmana": "fine", "jurmaana": "fine", "jarmaana": "fine", "jurmanay": "fine",
+    "جرمانہ": "fine", "جرمانے": "fine", "fines": "fine", "penalty": "fine", "penalties": "fine", "challan": "fine",
+
+    "baghair": "without", "bagair": "without", "bina": "without", "بغیر": "without", "بنا": "without",
+
+    "chahiye": "need", "chahiyen": "need", "chahiay": "need", "chaiye": "need", "zaroori": "need", "zarori": "need",
+    "ضروری": "need", "چاہیے": "need", "چاہئیں": "need", "chahie": "need",
+    "needed": "need", "needs": "need", "required": "need", "require": "need", "requires": "need",
+
+    "kaghaz": "document", "kaghazat": "document", "kagzat": "document", "kagaz": "document", "kaghzat": "document",
+    "kagzaat": "document", "کاغذات": "document", "دستاویزات": "document", "documents": "document", "docs": "document",
+    "doc": "document", "papers": "document",
+
+    "shanakhti card": "cnic", "shanakhti": "cnic", "شناختی کارڈ": "cnic", "id card": "cnic", "nic": "cnic",
+    "شناختی": "cnic",
+
+    "din": "day", "dino": "day", "days": "day", "دن": "day",
+    "mahine": "month", "mahina": "month", "mahinay": "month", "months": "month", "ماہ": "month", "مہینے": "month",
+    "hafte": "week", "hafta": "week", "haftay": "week", "weeks": "week", "ہفتے": "week", "ہفتہ": "week",
+    "saal": "year", "sal": "year", "years": "year", "yr": "year", "yrs": "year", "سال": "year",
+
+    "rupay": "rupees", "rupaye": "rupees", "rupey": "rupees", "rupee": "rupees", "rupye": "rupees", "rs": "rupees",
+    "روپے": "rupees", "روپیہ": "rupees", "pkr": "rupees",
+
+    "banwana": "get", "banwane": "get", "banwaun": "get", "banwayen": "get", "banwao": "get", "banwa": "get",
+    "banwaon": "get", "banwani": "get", "bnwana": "get", "bnwane": "get", "banana": "get", "banane": "get",
+    "banega": "get", "banwaye": "get", "banwaoon": "get", "lena": "get", "lene": "get", "hasil": "get",
+    "حاصل": "get", "بنوانے": "get", "بنوانا": "get", "بنوائیں": "get", "obtain": "get", "obtaining": "get",
+
+    "dobara": "retake", "dubara": "retake", "dubarah": "retake", "retest": "retake", "re test": "retake",
+    "re take": "retake", "دوبارہ": "retake",
+    "fail": "fail", "failed": "fail", "failing": "fail", "fails": "fail", "نا کام": "fail", "ناکام": "fail",
+
+    "tasdeeq": "verify", "tasdiq": "verify", "check": "verify", "checking": "verify", "verification": "verify",
+    "verifying": "verify", "تصدیق": "verify",
+
+    "gum": "lost", "gumshuda": "lost", "gum ho": "lost", "گم": "lost", "گمشدہ": "lost",
+    "dublicate": "duplicate", "duplicat": "duplicate", "duplicates": "duplicate", "ڈپلیکیٹ": "duplicate",
+
+    "aalmi": "international", "alami": "international", "bainulaqwami": "international",
+    "بین الاقوامی": "international", "idp": "international driving permit",
+    "bahir": "overseas", "bahar": "overseas", "pardes": "overseas", "abroad": "overseas", "overseas": "overseas",
+    "baharwatan": "overseas", "foreign": "overseas",
+
+    "ڈرائیونگ": "driving", "drivng": "driving", "draiving": "driving", "drivin": "driving",
+    "driver s": "driving", "drivers": "driving", "driver": "driving",
+    "ٹیسٹ": "test", "tests": "test", "imtihan": "test", "امتحان": "test",
+    "ای سائن": "e sign", "elicence": "e licence", "edriving": "e driving",
+    "میڈیکل": "medical", "doctor": "medical", "sehat": "medical",
+    "ٹکٹ": "ticket", "tickets": "ticket",
+    "آن لائن": "online", "onlaen": "online", "onlain": "online",
+    "mobile": "mobile", "موبائل": "mobile", "phone": "mobile",
+    "muft": "free", "مفت": "free",
+    "ejent": "agent", "agents": "agent", "dallal": "agent",
+    "kaun si": "which", "kaunsi": "which", "kaunsa": "which", "kon si": "which",
+    "ek sath": "together", "ek saath": "together", "saath": "together", "sath": "together", "ساتھ": "together",
+    "dono": "both", "دونوں": "both", "aur": "and", "اور": "and",
+    "validity": "valid", "kaarameed": "valid", "کارآمد": "valid", "wapas": "back",
+    "categories": "category", "categorie": "category",
+    "forms": "form", "photos": "photograph", "photographs": "photograph", "picture": "photograph", "tasveer": "photograph",
+    "تصویر": "photograph",
+    "centre": "center", "markaz": "center", "مرکز": "center",
+    "pass": "pass", "passed": "pass", "passes": "pass", "passing": "pass", "paas": "pass",
+    "applying": "apply", "applied": "apply", "applies": "apply", "application": "apply",
+    "hotay": "ho", "hoti": "ho", "hota": "ho",
+    "sakta": "can", "sakte": "can", "sakti": "can", "sakty": "can", "سکتا": "can", "سکتے": "can", "سکتی": "can"
+  },
+
+  "stopwords": [
+    "the", "a", "an", "is", "are", "was", "were", "be", "been", "am", "to", "of", "for", "in", "on", "at", "by", "with",
+    "from", "as", "do", "does", "did", "i", "my", "me", "we", "you", "your", "it", "its", "this", "that", "there", "so",
+    "if", "or", "will", "would", "should", "shall", "has", "have", "had", "any", "s", "t", "can", "and", "also", "then",
+    "ki", "ke", "ka", "ko", "ho", "hai", "hain", "hy", "hy", "he", "ne", "se", "mein", "main", "mai", "me", "kya", "ya",
+    "yeh", "ye", "wo", "woh", "aap", "apna", "apni", "mera", "meri", "mujhe", "hum", "tum", "to", "na", "bhi", "kar", "kia",
+    "liye", "lie", "likhe", "wala", "wali", "wale", "ek", "par", "per", "tak", "baad", "pehle", "jab", "kyun", "kyu",
+    "tha", "thi", "the", "thay", "gaya", "gayi", "hoga", "hogi", "hon", "hun", "karna", "karne", "karein", "karen",
+    "kiya", "kaun", "kon", "kaunsa", "rakhta", "milta", "mil", "milti", "milte", "dein", "den", "de", "do",
+    "کی", "کے", "کا", "کو", "ہے", "ہیں", "میں", "سے", "پر", "کیا", "لیے", "لئے", "ہوتا", "ہوتی", "ہو", "ہوں", "تھا",
+    "ایک", "یہ", "وہ", "بھی", "نہیں", "ہی", "تک", "جو", "اس", "ان", "کر", "کرنا", "کریں", "گا", "گی", "گے", "ہوگا", "ہوگی",
+    "مجھے", "میرا", "میری", "آپ", "اپنا", "اپنی", "پھر", "تو", "یا", "اگر", "لئی"
+  ],
+
+  "char_map": {
+    "ي": "ی", "ى": "ی", "ې": "ی", "ك": "ک", "ۃ": "ہ", "ة": "ہ", "ه": "ہ", "ۂ": "ہ", "أ": "ا", "إ": "ا"
+  },
+
+  "_expansions_comment": "QUERY-ONLY search hints: if the normalised query contains the trigger words, these extra words are appended before searching (like a thesaurus: 'how do I get a licence' is a question about the steps/process). They are never shown to the user.",
+  "query_expansions": {
+    "how get": "steps path process",
+    "how much day": "wait period",
+    "how much age": "minimum age"
+  },
+
+  "_unsupported_comment": "Places for which the KB has NO licensing rules (a passage may merely mention them). A query that names one of these gets the refusal instead of an unrelated passage.",
+  "unsupported_places": ["dubai", "uae", "saudi", "saudia", "london", "america", "usa", "canada", "china", "uk", "england", "australia", "turkey", "qatar", "oman", "kuwait"],
+
+  "_regions_comment": "Passages that mention one of these places are demoted (score x region_penalty) UNLESS the user's query mentions that place too.",
+  "regions": {
+    "india": ["india", "indian"],
+    "sindh": ["sindh", "karachi"],
+    "islamabad": ["islamabad"],
+    "murree": ["murree"],
+    "ring road": ["ring road"],
+    "dubai": ["dubai", "uae"]
+  },
+  "region_penalty": 0.4
+}

@@ -1,0 +1,6 @@
+2026-12-11T08:04:45.745624+00:00 | action=login_failed | detail=attempt=1
+2026-12-11T08:04:45.768563+00:00 | action=login_success | detail=source=st.secrets
+2026-12-11T08:04:45.848950+00:00 | action=add_passage | detail=id=L888 audit=clean
+2026-12-11T08:04:48.929318+00:00 | action=login_failed | detail=attempt=1
+2026-12-11T08:04:48.955997+00:00 | action=login_success | detail=source=none
+2026-12-11T08:04:49.816762+00:00 | action=session_timeout | detail=admin session expired
